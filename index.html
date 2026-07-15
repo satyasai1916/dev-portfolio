@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Satya Yallavula — Software Engineer building scalable products, AI systems, and distributed platforms serving millions of subscribers." />
+  <meta name="author" content="Satya Yallavula" />
+  <meta property="og:title" content="Satya Yallavula | Software Engineer" />
+  <meta property="og:description" content="Product-minded engineer building scalable backend, AI, and distributed systems." />
+  <meta property="og:type" content="website" />
+  <title>Satya Yallavula | Software Engineer</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header id="navbar">
+    <nav class="nav container-wide">
+      <a href="#home" class="logo">SY</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme"></button>
+        <button id="menuToggle" class="icon-btn menu-btn" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero section-pad">
+      <div class="container-narrow hero-inner reveal">
+        <div class="hero-avatar">
+          <img src="assets/profile.png" alt="Satya Yallavula" width="160" height="160" />
+        </div>
+        <h1 class="hero-name gradient-text">Satya Yallavula</h1>
+        <p class="hero-title">Software Engineer</p>
+        <div class="strengths">
+          <span class="chip">Product</span>
+          <span class="chip">AI</span>
+          <span class="chip">Backend</span>
+          <span class="chip">Scalability</span>
+        </div>
+        <p class="hero-intro">
+          I build and scale high-throughput systems — from terabyte ETL pipelines and RAG agents to
+          microservices on Kubernetes serving millions of subscribers. Product-minded engineer who turns
+          business problems into reliable software.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects →</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+        <div class="hero-social">
+          <a href="https://github.com/satyasai1916" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://www.linkedin.com/in/venkata-satya-sai-yallavula-bb64821b1/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="mailto:yvssai04@gmail.com" aria-label="Email">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-band">
+      <div class="container-wide stats-grid">
+        <div class="stat reveal"><span class="stat-num">10M+</span><span class="stat-label">Subscribers impacted</span></div>
+        <div class="stat reveal"><span class="stat-num">100K+</span><span class="stat-label">Network cells optimized</span></div>
+        <div class="stat reveal"><span class="stat-num">TB-scale</span><span class="stat-label">Data pipelines built</span></div>
+        <div class="stat reveal"><span class="stat-num">4+ yrs</span><span class="stat-label">Building at scale</span></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section-pad">
+      <div class="container-wide">
+        <div class="section-head reveal">
+          <span class="eyebrow">Selected work</span>
+          <h2 class="section-title gradient-text">Projects</h2>
+          <p class="section-sub">A journey from first CRUD app to production AI and distributed systems.</p>
+        </div>
+        <div class="grid grid-projects" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section-pad section-alt">
+      <div class="container-narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">Career</span>
+          <h2 class="section-title gradient-text">Experience</h2>
+          <p class="section-sub">Growth from big-data engineering to product-minded systems ownership.</p>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section-pad">
+      <div class="container-wide">
+        <div class="section-head reveal">
+          <span class="eyebrow">Toolbox</span>
+          <h2 class="section-title gradient-text">Skills &amp; Technologies</h2>
+        </div>
+        <div class="grid grid-skills" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Patents -->
+    <section id="patents" class="section-pad section-alt">
+      <div class="container-narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">Research</span>
+          <h2 class="section-title gradient-text">Patents</h2>
+        </div>
+        <div id="patentsList"></div>
+      </div>
+    </section>
+
+    <!-- Writing -->
+    <section id="writing" class="section-pad">
+      <div class="container-wide">
+        <div class="section-head reveal">
+          <span class="eyebrow">Writing</span>
+          <h2 class="section-title gradient-text">Tech Blogs &amp; Articles</h2>
+          <p class="section-sub">Lessons from running real systems in production.</p>
+        </div>
+        <div class="grid grid-blogs" id="blogsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-pad section-alt">
+      <div class="container-narrow contact-inner reveal">
+        <h2 class="section-title gradient-text">Let's build something</h2>
+        <p class="section-sub">Open to conversations about scalable systems, AI products, and interesting problems.</p>
+        <div class="contact-actions">
+          <a href="mailto:yvssai04@gmail.com" class="btn btn-primary">yvssai04@gmail.com</a>
+          <a href="https://www.linkedin.com/in/venkata-satya-sai-yallavula-bb64821b1/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+          <a href="https://github.com/satyasai1916" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container-wide footer-inner">
+      <span>© <span id="year"></span> Satya Yallavula</span>
+      <span>Built as a static site · Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
