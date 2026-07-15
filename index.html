@@ -26,6 +26,7 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#writing">Writing</a></li>
+        <li><a href="#beyond">Beyond Code</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <div class="nav-actions">
@@ -36,6 +37,16 @@
       </div>
     </nav>
   </header>
+
+  <nav class="scrollspy" aria-label="Page sections">
+    <a href="#home" data-section="home" aria-label="Home"><span>Home</span></a>
+    <a href="#projects" data-section="projects" aria-label="Projects"><span>Projects</span></a>
+    <a href="#experience" data-section="experience" aria-label="Experience"><span>Experience</span></a>
+    <a href="#skills" data-section="skills" aria-label="Skills"><span>Skills</span></a>
+    <a href="#writing" data-section="writing" aria-label="Writing"><span>Writing</span></a>
+    <a href="#beyond" data-section="beyond" aria-label="Beyond Code"><span>Beyond Code</span></a>
+    <a href="#contact" data-section="contact" aria-label="Contact"><span>Contact</span></a>
+  </nav>
 
   <main>
     <!-- Hero -->
@@ -53,9 +64,16 @@
           <span class="chip">Scalability</span>
         </div>
         <p class="hero-intro">
-          I build and scale high-throughput systems — from terabyte ETL pipelines and RAG agents to
-          microservices on Kubernetes serving millions of subscribers. Product-minded engineer who turns
-          business problems into reliable software.
+          I’m a software engineer focused on building reliable systems that scale. I’ve worked across data
+          pipelines, distributed backend services, microservices, and telecom optimization platforms used at
+          large scale.
+          <br /><br />
+          A unique part of my work is integrating AI/ML workflows and intent-based optimization into reliable
+          production software. I enjoy owning the full journey—from understanding the problem and designing the
+          system to shipping it, learning from users, and improving it over time.
+          <br /><br />
+          I’ve also experimented with RAG, fine-tuning and other LLM optimization techniques, and I make it a
+          point to stay current as the AI space keeps evolving fast.
         </p>
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">View Projects →</a>
@@ -88,6 +106,17 @@
           <p class="section-sub">A journey from first CRUD app to production AI and distributed systems.</p>
         </div>
         <div class="grid grid-projects" id="projectsGrid"></div>
+        <div class="projects-more reveal">
+          <p>Want to see more of what I’m building and experimenting with?</p>
+          <a
+            href="https://github.com/satyasai1916"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-outline"
+          >
+            View more on GitHub ↗
+          </a>
+        </div>
       </div>
     </section>
 
@@ -137,8 +166,43 @@
       </div>
     </section>
 
+    <!-- Beyond Code -->
+    <section id="beyond" class="section-pad section-alt">
+      <div class="container-narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">Beyond work</span>
+          <h2 class="section-title gradient-text">Beyond Code</h2>
+          <p class="section-sub">What keeps me moving, curious, and recharged.</p>
+        </div>
+        <article class="card beyond-card reveal">
+          <div class="beyond-copy">
+            <span class="status-live"><span class="status-dot"></span> Currently curious</span>
+            <h3>Always learning. Rarely sitting still.</h3>
+          </div>
+          <div class="status-grid">
+            <div class="status-item">
+              <span class="status-icon">⌁</span>
+              <div><small>Exploring</small><strong>Intent-based systems · High reliability · High throughput</strong></div>
+            </div>
+            <div class="status-item">
+              <span class="status-icon">⚡</span>
+              <div><small>Powered by</small><strong>Curiosity &amp; caffeine</strong></div>
+            </div>
+            <div class="status-item">
+              <span class="status-icon">◉</span>
+              <div><small>Offline mode</small><strong>Sports, gym &amp; PS5</strong></div>
+            </div>
+            <div class="status-item">
+              <span class="status-icon">↗</span>
+              <div><small>Working style</small><strong>Product-first, reliability-focused</strong></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- Contact -->
-    <section id="contact" class="section-pad section-alt">
+    <section id="contact" class="section-pad">
       <div class="container-narrow contact-inner reveal">
         <h2 class="section-title gradient-text">Let's build something</h2>
         <p class="section-sub">Open to conversations about scalable systems, AI products, and interesting problems.</p>

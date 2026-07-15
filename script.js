@@ -34,6 +34,32 @@
   window.addEventListener("scroll", onScroll);
   onScroll();
 
+  /* ---------- Section scrollspy ---------- */
+  const spyLinks = [...document.querySelectorAll(".scrollspy a")];
+  const spySections = spyLinks
+    .map((link) => document.getElementById(link.dataset.section))
+    .filter(Boolean);
+
+  function updateScrollspy() {
+    const marker = window.scrollY + window.innerHeight * 0.38;
+    let active = spySections[0]?.id;
+
+    spySections.forEach((section) => {
+      if (section.offsetTop <= marker) active = section.id;
+    });
+
+    spyLinks.forEach((link) => {
+      const selected = link.dataset.section === active;
+      link.classList.toggle("active", selected);
+      if (selected) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
+  }
+
+  window.addEventListener("scroll", updateScrollspy, { passive: true });
+  window.addEventListener("resize", updateScrollspy);
+  updateScrollspy();
+
   /* ---------- Render helpers ---------- */
   const el = (tag, cls, html) => {
     const n = document.createElement(tag);
